@@ -49,7 +49,7 @@ jobs:
           git commit -q -m "Demo recording from run $env:GITHUB_RUN_ID"
           git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:demo-video
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: demo
